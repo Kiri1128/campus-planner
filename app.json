@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Campus Planner",
+    "slug": "campus-planner",
+    "scheme": "campusplanner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.campusplanner.app"
+    },
+    "android": {
+      "package": "com.campusplanner.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4F46E5"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#111827"
+    }
+  }
+}

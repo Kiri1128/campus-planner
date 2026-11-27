@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2020",
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "outDir": ".test-build",
+    "rootDir": "."
+  },
+  "include": [
+    "src/types/*.ts",
+    "src/utils/*.ts",
+    "src/api/*.ts",
+    "src/features/tasks/queryKeys.ts",
+    "src/features/tasks/invalidation.ts",
+    "src/features/tasks/requireToken.ts",
+    "src/auth/restoreSession.ts"
+  ]
+}
